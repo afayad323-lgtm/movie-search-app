@@ -1,0 +1,47 @@
+body{
+    background-color: #111;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.movie-card{
+    display: flex;
+    gap: 30px;
+    background: #1c1c1c;
+    padding: 20px;
+    border-radius: 10px;
+     box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+.movie-card img{
+      width: 280px;
+    border-radius: 10px;
+}
+
+.info h1 {
+    margin-top: 0;
+    color: #ff3d00;
+}
+
+.info p {
+    margin: 10px 0;
+    line-height: 1.6;
+}
+
+@media(max-width:768px){
+    .movie-card{
+        display: flex;
+        flex-direction: column;
+    }
+    .movie-card img{
+        width: 100%;
+    }
+}
